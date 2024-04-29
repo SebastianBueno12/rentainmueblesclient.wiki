@@ -1,0 +1,1 @@
+![Entidad Relacion Inmuebles](https://github.com/SebastianBueno12/proyecto-ingenieriasoftwere/assets/159496797/15d592e6-728f-4950-8fe5-7740d44ba0e2)
