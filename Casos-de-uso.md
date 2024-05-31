@@ -11,13 +11,11 @@ Código | Nombre corto | Prioridad
 [CU09](CU09) | Recuperar contraseña  | alta
 [CU010](CU10) | Calcular costo total de reserva | alta
 [CU011](CU11) | Actualizar perfil personal  | alta
-[CU012](CU12) |  Generar informes | alta
-[CU013](CU13) |  Visualizar precios de inmuebles  | media
-[CU014](CU14) |  Filtrar búsqueda avanzada   | alta
-[CU015](CU15) | Visualizar información detallada de inmuebles | alta
-[CU016](CU16) |  Gestionar comodidades   | baja
-[CU017](CU17) | observar políticas de cancelación  | baja
-[CU018](CU18) | Enviar confirmación de reserva| Media
-[CU019](CU19) |    Actualizar estado de reserva  | Media
-[CU020](CU20) |  observar historial de reservas  |    Media
-[CU021](CU21) | Realizar pago seguro utilizando PSE| alta
+[CU013](CU12) |  Visualizar precios de inmuebles  | media
+[CU014](CU13) |  Filtrar búsqueda avanzada   | alta
+[CU015](CU14) | Visualizar información detallada de inmuebles | alta
+[CU017](CU15) | observar políticas de cancelación  | baja
+[CU018](CU16) | Enviar confirmación de reserva| Media
+[CU019](CU17) |    Actualizar estado de reserva  | Media
+[CU020](CU18) |  observar historial de reservas  |    Media
+[CU021](CU19) | Realizar pago seguro utilizando PSE| alta
